@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { Menu, X, HeartPulse } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { navLinks } from '../data/ksrData';
+import logoKsr from '../assets/logo-ksr.png';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -10,22 +11,16 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Identitas Logo */}
-          <a href="#beranda" className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-red-600 flex items-center justify-center text-white shadow-sm">
-              <HeartPulse className="w-6 h-6" />
-            </div>
-            <div>
-              <span className="font-bold text-slate-900 text-lg block leading-tight">
-                KSR PMI
-              </span>
-              <span className="text-xs font-medium text-red-600 tracking-wide">
-                Unit ITN Malang
-              </span>
-            </div>
+          <a href="#beranda" className="flex items-center">
+            <img
+              src={logoKsr}
+              alt="Logo KSR PMI Unit ITN Malang"
+              className="h-11 sm:h-12 w-auto object-contain"
+            />
           </a>
 
           {/* Menu Desktop */}
-          <nav className="hidden md:flex items-center gap-7">
+          <nav className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (
               <a
                 key={link.name}
@@ -35,12 +30,6 @@ export default function Navbar() {
                 {link.name}
               </a>
             ))}
-            <a
-              href="#layanan"
-              className="px-4 py-2.5 rounded-lg bg-red-600 text-white text-sm font-semibold hover:bg-red-700 transition-colors shadow-xs"
-            >
-              Ajukan Tim Medis
-            </a>
           </nav>
 
           {/* Tombol Hamburger Mobile */}
@@ -67,13 +56,6 @@ export default function Navbar() {
               {link.name}
             </a>
           ))}
-          <a
-            href="#layanan"
-            onClick={() => setIsOpen(false)}
-            className="block w-full text-center mt-3 px-4 py-2.5 rounded-lg bg-red-600 text-white font-semibold"
-          >
-            Ajukan Tim Medis
-          </a>
         </div>
       )}
     </header>

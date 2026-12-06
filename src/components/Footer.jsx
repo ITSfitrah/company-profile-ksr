@@ -1,5 +1,6 @@
-import { MapPin, Phone, Mail, HeartPulse } from 'lucide-react';
+import { MapPin, Phone, Mail } from 'lucide-react';
 import { navLinks, contactInfo } from '../data/ksrData';
+import logoKsr from '../assets/logo-ksr.png'; // Pastikan nama file sesuai dengan yang ada di src/assets/
 
 export default function Footer() {
   return (
@@ -8,13 +9,12 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
           {/* Kolom 1: Profil Singkat */}
           <div>
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-9 h-9 rounded-lg bg-red-600 flex items-center justify-center text-white">
-                <HeartPulse className="w-5 h-5" />
-              </div>
-              <span className="font-bold text-white text-lg">
-                KSR PMI Unit ITN Malang
-              </span>
+            <div className="mb-4">
+              <img
+                src={logoKsr}
+                alt="Logo KSR PMI Unit ITN Malang"
+                className="h-11 w-auto object-contain bg-white rounded-lg px-3 py-1.5"
+              />
             </div>
             <p className="text-sm text-slate-400 leading-relaxed mb-4">
               Unit Kegiatan Mahasiswa Korps Sukarela Palang Merah Indonesia Institut Teknologi Nasional Malang. Bergerak dalam pelayanan kemanusiaan, pertolongan pertama, dan kesiapsiagaan bencana.
