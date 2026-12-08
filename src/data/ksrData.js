@@ -3,7 +3,7 @@ export const navLinks = [
   { name: 'Tentang', href: '#tentang' },
   { name: '7 Prinsip', href: '#prinsip' },
   { name: 'Program Kerja', href: '#proker' },
-  { name: 'Galeri', href: '#galeri' },
+  { name: 'Berita', href: '#berita' },
 ];
 
 export const sevenPrinciples = [
@@ -20,7 +20,7 @@ export const sevenPrinciples = [
   {
     id: 'kenetralan',
     title: 'Kenetralan',
-    desc: 'Agar senantiasa mendapat kepercayaan dari semua pihak, gerakan ini tidak boleh memihak atau melibatkan diri dalam pertentangan politik, kesukuan, agama, atau ideologi.',
+    desc: 'Agar senantiasa mendapat kepercayaan dari semua pihak, gerakan ini tidak boleh memihak atau melibatkan diri dalam pertolongan politik, kesukuan, agama, atau ideologi.',
   },
   {
     id: 'kemandirian',
@@ -89,60 +89,48 @@ export const programs = [
   },
 ];
 
-export const galleryItems = [
+export const newsItems = [
   {
     id: 1,
-    title: 'Diklatsar Lapangan Anggota Baru',
-    category: 'Diklatsar',
-    date: 'Oktober 2025',
-    location: 'Coban Rondo, Kabupaten Malang',
+    title: 'KSR PMI Unit ITN Malang Sukses Gelar Diklatsar Lapangan Angkatan Baru',
+    category: 'Kegiatan',
+    date: '18 Oktober 2026',
+    author: 'Divisi Humas & Publikasi',
     image: 'https://images.unsplash.com/photo-1526976668912-1a811878dd37?auto=format&fit=crop&w=1000&q=80',
-    desc: 'Simulasi evakuasi medan terjal dan manajemen posko lapangan dalam rangkaian Pendidikan dan Latihan Dasar KSR PMI Unit ITN Malang.',
+    summary: 'Sebanyak puluhan calon anggota muda mengikuti simulasi evakuasi medis lapangan dan manajemen posko bencana selama tiga hari.',
+    content: [
+      'MALANG — UKM KSR PMI Unit Institut Teknologi Nasional (ITN) Malang kembali menuntaskan rangkaian Pendidikan dan Latihan Dasar (Diklatsar) lapangan bagi calon anggota baru periode 2026.',
+      'Selama kegiatan berlangsung, peserta dibekali praktik langsung pertolongan pertama gawat darurat (PPGD), navigasi darat, dapur umum, hingga simulasi evakuasi korban di medan terjal.',
+      'Melalui tahapan ini, anggota muda diharapkan siap diterjunkan dalam berbagai tugas pelayanan kemanusiaan baik di lingkungan kampus maupun masyarakat luas.',
+    ],
   },
   {
     id: 2,
-    title: 'Aksi Donor Darah Civitas Academica',
-    category: 'Donor Darah',
-    date: 'Desember 2025',
-    location: 'Aula Kampus 1 ITN Malang',
+    title: 'Puluhan Kantong Darah Terkumpul dalam Aksi Donor Darah Kampus 1',
+    category: 'Kemanusiaan',
+    date: '04 November 2026',
+    author: 'Bidang Pelayanan Sosial',
     image: 'https://images.unsplash.com/photo-1615461066841-6116e61058f4?auto=format&fit=crop&w=1000&q=80',
-    desc: 'Kegiatan donor darah rutin hasil kolaborasi UKM KSR PMI Unit ITN Malang bersama Unit Donor Darah (UDD) PMI Kota Malang.',
+    summary: 'Kolaborasi rutin bersama UDD PMI Kota Malang mendapat antusiasme tinggi dari mahasiswa, dosen, dan tenaga kependidikan.',
+    content: [
+      'MALANG — Bekerja sama dengan Unit Donor Darah (UDD) PMI Kota Malang, KSR PMI Unit ITN Malang menyelenggarakan kegiatan donor darah rutin di Aula Kampus 1.',
+      'Kegiatan ini bertujuan membantu ketersediaan stok darah di wilayah Malang Raya sekaligus menumbuhkan kesadaran gaya hidup sehat dan kepedulian sosial di kalangan civitas academica.',
+      'Seluruh peserta menjalani pemeriksaan tekanan darah dan kadar hemoglobin (Hb) oleh petugas medis sebelum proses pengambilan darah dilakukan.',
+    ],
   },
   {
     id: 3,
-    title: 'Pelatihan Pertolongan Pertama Gawat Darurat',
+    title: 'Peningkatan Kapasitas Relawan Lewat Latihan Gabungan Se-Malang Raya',
     category: 'Pelatihan',
-    date: 'Februari 2026',
-    location: 'Sekretariat UKM Kampus 1 ITN Malang',
+    date: '22 November 2026',
+    author: 'Divisi Diklat & Litbang',
     image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1000&q=80',
-    desc: 'Latihan rutin pembalutan, pembidaian, dan bantuan hidup dasar (BHD) guna menjaga kesiapan personel di lapangan.',
-  },
-  {
-    id: 4,
-    title: 'Bakti Sosial & Edukasi Kesehatan',
-    category: 'Bakti Sosial',
-    date: 'April 2026',
-    location: 'Desa Binaan Malang Raya',
-    image: 'https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1000&q=80',
-    desc: 'Pemeriksaan kesehatan dasar gratis dan penyuluhan pertolongan pertama di lingkungan rumah tangga bagi warga sekitar.',
-  },
-  {
-    id: 5,
-    title: 'Latihan Gabungan KSR Se-Malang Raya',
-    category: 'Pelatihan',
-    date: 'Juni 2026',
-    location: 'Kampus 2 ITN Malang',
-    image: 'https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=1000&q=80',
-    desc: 'Sinergi latihan simulasi bencana dan pertukaran pengetahuan teknis antarunit KSR perguruan tinggi di wilayah Malang.',
-  },
-  {
-    id: 6,
-    title: 'Pengukuhan Anggota Penuh KSR PMI',
-    category: 'Diklatsar',
-    date: 'Agustus 2026',
-    location: 'Kampus 1 ITN Malang',
-    image: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1000&q=80',
-    desc: 'Upacara pelantikan dan penyematan atribut resmi kepada anggota muda yang telah menyelesaikan seluruh tahapan diklat.',
+    summary: 'Anggota aktif KSR PMI ITN Malang memperdalam standar penanganan cedera jaringan lunak dan bantuan hidup dasar bersama unit perguruan tinggi lain.',
+    content: [
+      'MALANG — Guna menyamakan standar prosedur pertolongan pertama di lapangan, KSR PMI Unit ITN Malang berpartisipasi aktif dalam Latihan Gabungan KSR Perguruan Tinggi se-Malang Raya.',
+      'Materi difokuskan pada triase korban massal, teknik pembidaian cepat, serta koordinasi komunikasi radio antarposko saat terjadi kondisi darurat.',
+      'Sinergi lintas kampus ini memperkuat jejaring relawan mahasiswa agar mampu bergerak terpadu ketika dibutuhkan dalam situasi kebencanaan.',
+    ],
   },
 ];
 
