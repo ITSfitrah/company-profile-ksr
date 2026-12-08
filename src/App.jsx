@@ -4,7 +4,7 @@ import Hero from './sections/Hero';
 import About from './sections/About';
 import Principles from './sections/Principles';
 import Programs from './sections/Programs';
-import Gallery from './sections/Gallery';
+import Gallery from './sections/News';
 
 export default function App() {
   return (
